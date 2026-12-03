@@ -28,8 +28,9 @@ Cornell University
 Dyson School of Applied Economics and Management  
 
 NBER Research Associate  
+AERE Board of Directors (starting 2027)  
 EDF Economics Advisory Council  
-JAERE Editorial Council  
+JAERE Co-editor (starting 2027)  
 CESifo Research Network Affiliate  
 
 Former Chief Environmental Economist  
@@ -70,7 +71,8 @@ Media: [The Economic Times](https://t.co/55NzVfuCJl)
 <!-- **Revise and resubmit at Journal of Political Economy: Macroeconomics**   -->
 
 **[Pollution pricing in equilibrium: Production, reallocation, and aggregate impacts](https://www.nber.org/papers/w35682)**  
-Andrew Butters, Jackson Dorsey, Ivan Rudik
+Andrew Butters, Jackson Dorsey, Ivan Rudik  
+**Revise and resubmit at American Economic Review**
 
 
 ## Published and Forthcoming Papers
