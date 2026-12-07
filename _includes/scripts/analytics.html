@@ -16,3 +16,20 @@
     panelbear('config', { site: '{{site.panelbear_analytics}}' });
   </script>
 {%- endif -%}
+{% if jekyll.environment == "production" %}
+  <!-- Statcounter for ivanrudik.com -->
+  <script>
+    var sc_project = 13380118;
+    var sc_invisible = 1;
+    var sc_security = "47c594f8";
+  </script>
+  <script async src="https://www.statcounter.com/counter/counter.js"></script>
+  <noscript>
+    <div class="statcounter">
+      <a title="Web Analytics Made Easy - Statcounter" href="https://statcounter.com/" target="_blank">
+        <img class="statcounter" src="https://c.statcounter.com/13380118/0/47c594f8/1/"
+             alt="Web Analytics Made Easy - Statcounter" referrerpolicy="no-referrer-when-downgrade">
+      </a>
+    </div>
+  </noscript>
+{% endif %}
