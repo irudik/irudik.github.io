@@ -21,21 +21,19 @@ git push -->
 
 ## **Ivan Rudik**
 
-Kenneth L. Robinson Professor of Applied Economics and Public Policy  
-Associate Professor  
-Director of Graduate Studies  
-Cornell University  
+**Cornell University**  
 Dyson School of Applied Economics and Management  
+Kenneth L. Robinson Professor of Applied Economics and Public Policy  
+Associate Professor and Director of Graduate Studies
 
+**Research affiliations**  
 NBER Research Associate  
-AERE Board of Directors (starting 2027)  
-EDF Economics Advisory Council  
-JAERE Co-editor (starting 2027)  
-CESifo Research Network Affiliate  
+CESifo Research Network Affiliate
 
-Former Chief Environmental Economist  
-White House Office of Science and Technology Policy
-<!--    -->
+**Editorial and professional service**  
+JAERE Co-editor (starting 2027)  
+AERE Board of Directors (starting 2027)  
+EDF Economics Advisory Council
 
 ### [CV](/assets/pdf/rudik_cv.pdf)
 
@@ -74,12 +72,15 @@ Media: [The Economic Times](https://t.co/55NzVfuCJl)
 Andrew Butters, Jackson Dorsey, Ivan Rudik  
 **Revise and resubmit at American Economic Review**
 
+**Who benefits from U.S. permitting reform?**  
+Kyle C. Meng, Ivan Rudik
+
 
 ## Published and Forthcoming Papers
 
 
 **[The social value of hurricane forecasts](https://www.nber.org/papers/w32548)**  
-Molina, R. and I. Rudik. Forthcoming.  
+Molina, R. and I. Rudik. 2027.  
 Media: [Marketplace 1](https://www.marketplace.org/2024/06/13/better-hurricane-forecasts-are-preventing-damage-and-saving-money-study-says/), [Marketplace 2](https://www.marketplace.org/2024/05/27/biden-administrationhurricane-forecasting-investment/), [Planet Money](https://www.npr.org/2024/11/11/1212475049/indicator-what-is-weather-forecasts-worth), [NBER Digest](https://www.nber.org/digest/202409/value-improving-hurricane-forecasts)  
 **American Economic Journal: Economic Policy.**  
 
