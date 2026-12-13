@@ -15,21 +15,6 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-## Work in progress
-
-**Hurricane hunters and the economic value of augmented observations for hurricane forecasts**  
-Renato Molina, Diego S. Cardoso, Ivan Rudik, Brian McNoldy, Mark DeMaria, David Nolan
-
-**Climate change and market power**  
-Jack Ma, Hui Zhou, Wangyang Lai, Ivan Rudik, Shanjun Li
-
-**The distributional and aggregate effects of factor-biased climate change**  
-Tianzi Liu, Ivan Rudik, Zebang Xu
-
-**Equity and efficiency in international climate adaptation portfolios**  
-Derek Lemoine, Antonia Marcheva, Ivan Rudik
-
-
 ## Working papers
 
 **[Are carbon tariffs climate policy?](https://www.nber.org/papers/w35307)**  
@@ -50,6 +35,21 @@ Andrew Butters, Jackson Dorsey, Ivan Rudik
 
 **Who benefits from U.S. permitting reform?**  
 Kyle C. Meng, Ivan Rudik
+
+
+## Work in progress
+
+**Hurricane hunters and the economic value of augmented observations for hurricane forecasts**  
+Renato Molina, Diego S. Cardoso, Ivan Rudik, Brian McNoldy, Mark DeMaria, David Nolan
+
+**Climate change and market power**  
+Jack Ma, Hui Zhou, Wangyang Lai, Ivan Rudik, Shanjun Li
+
+**The distributional and aggregate effects of factor-biased climate change**  
+Tianzi Liu, Ivan Rudik, Zebang Xu
+
+**Equity and efficiency in international climate adaptation portfolios**  
+Derek Lemoine, Antonia Marcheva, Ivan Rudik
 
 
 ## Published and Forthcoming Papers
