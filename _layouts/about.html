@@ -3,10 +3,10 @@ layout: default
 ---
 
 <!-- about.html -->
-      <div class="post">
-        <article>
+      <div class="post homepage-panels">
           {% if page.profile -%}
-          <div class="profile float-{%- if page.profile.align == 'left' -%}left{%- else -%}right{%- endif -%}">
+          <aside class="homepage-profile" aria-labelledby="ivan-rudik">
+            <h1 id="ivan-rudik">{{ page.profile.name }}</h1>
             {%- if page.profile.image %}
               {%- assign profile_image_path = page.profile.image | prepend: 'assets/img/' -%}
 
@@ -19,19 +19,33 @@ layout: default
               {% include figure.html
               path=profile_image_path
               class=profile_image_class
-              alt=page.profile.image -%}
+              alt=page.profile.name -%}
             {% endif -%}
             {%- if page.profile.address %}
             <div class="address">
               {{ page.profile.address }}
             </div>
             {%- endif %}
-          </div>
+            {%- capture profile_details -%}{% include homepage-profile.md %}{%- endcapture -%}
+            {{ profile_details | markdownify }}
+          <!-- Social -->
+          {%- if page.social %}
+            <div class="profile-contact">
+              <div class="contact-icons">
+                {% include social.html %}
+              </div>
+
+              <div class="contact-note">
+                {{ site.contact_note }}
+              </div>
+
+            </div>
+          {%- endif %}
+          </aside>
           {%- endif %}
 
-          <div class="clearfix">
+          <main class="homepage-research">
             {{ content }}
-          </div>
 
           <!-- News -->
           {% if page.news and site.announcements.enabled -%}
@@ -51,19 +65,5 @@ layout: default
             {%- include selected_papers.html %}
           {%- endif %}
 
-          <!-- Social -->
-          {%- if page.social %}
-            <div class="social">
-              <div class="contact-icons">
-                {% include social.html %}
-              </div>
-
-              <div class="contact-note">
-                {{ site.contact_note }}
-              </div>
-
-            </div>
-          {%- endif %}
-        </article>
-
-</div>
+        </main>
+      </div>

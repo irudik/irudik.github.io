@@ -1,0 +1,32 @@
+/* Homepage profile and research columns */
+.container:has(> .homepage-panels) {
+  max-width: 76rem;
+  padding-inline: clamp(1rem, 3vw, 2.5rem);
+}
+.homepage-panels {
+  display: grid;
+  gap: 2rem;
+}
+.homepage-profile img {
+  width: 100%;
+  max-width: 22rem;
+  height: auto;
+}
+.homepage-profile h1 {
+  font-size: 2.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.homepage-research {
+  min-width: 0;
+}
+@media (min-width: 52rem) {
+  .homepage-panels {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    column-gap: clamp(2rem, 4vw, 4rem);
+  }
+  .homepage-profile {
+    border-right: 1px solid var(--global-divider-color, #ddd);
+    padding-right: clamp(1.5rem, 3vw, 3rem);
+  }
+}

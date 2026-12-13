@@ -5,7 +5,7 @@ permalink: /
 subtitle: 
 
 profile:
-  align: right
+  name: Ivan Rudik
   image: rudik_photo.jpg
   image_circular: false
 
@@ -14,30 +14,6 @@ latest_posts: false  # includes a list of the newest posts
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
-
-<!-- bundle exec jekyll serve
-bin/deploy --user
-git push -->
-
-## **Ivan Rudik**
-
-**Cornell University**  
-Dyson School of Applied Economics and Management  
-Kenneth L. Robinson Professor of Applied Economics and Public Policy  
-Associate Professor and Director of Graduate Studies
-
-**Research affiliations**  
-NBER Research Associate  
-CESifo Research Network Affiliate
-
-**Editorial and professional service**  
-JAERE Co-editor (starting 2027)  
-AERE Board of Directors (starting 2027)  
-EDF Economics Advisory Council
-
-### [CV](/assets/pdf/rudik_cv.pdf)
-
-<br><br><br>
 
 ## Work in progress
 
