@@ -8,7 +8,7 @@ last_name: Rudik
 description: Ivan Rudik - Cornell University
 
 lang: en
-icon: 
+icon: rudik-initials.svg
 
 url: https://irudik.github.io
 baseurl: ""
@@ -34,7 +34,6 @@ max_width: 800px
 # -----------------------------------------------------------------------------
 
 github_username: irudik
-twitter_username: ivanjrudik
 
 # -----------------------------------------------------------------------------
 # Collections
