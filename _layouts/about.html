@@ -28,19 +28,12 @@ layout: default
             {%- endif %}
             {%- capture profile_details -%}{% include homepage-profile.md %}{%- endcapture -%}
             {{ profile_details | markdownify }}
-          <!-- Social -->
-          {%- if page.social %}
-            <div class="profile-contact">
-              <div class="contact-icons">
-                {% include social.html %}
-              </div>
-
-              <div class="contact-note">
-                {{ site.contact_note }}
-              </div>
-
+            <div class="profile-links" id="cv">
+              <a href="{{ '/assets/pdf/rudik_cv.pdf' | relative_url }}">CV</a>
+              {% if page.social and site.github_username %}
+              <a href="https://github.com/{{ site.github_username }}" aria-label="GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+              {% endif %}
             </div>
-          {%- endif %}
           </aside>
           {%- endif %}
 

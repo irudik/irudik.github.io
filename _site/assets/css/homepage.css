@@ -30,3 +30,9 @@
     padding-right: clamp(1.5rem, 3vw, 3rem);
   }
 }
+.profile-links {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  font-size: 1.5rem;
+}

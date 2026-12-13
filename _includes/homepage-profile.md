@@ -11,5 +11,3 @@ CESifo Research Network Affiliate
 JAERE Co-editor (starting 2027)  
 AERE Board of Directors (starting 2027)  
 EDF Economics Advisory Council
-
-### [CV](/assets/pdf/rudik_cv.pdf)
