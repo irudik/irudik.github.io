@@ -5,7 +5,7 @@
 }
 .homepage-panels {
   display: grid;
-  font-size: .875rem;
+  font-size: .9375rem;
   gap: 2rem;
 }
 .homepage-profile img {
